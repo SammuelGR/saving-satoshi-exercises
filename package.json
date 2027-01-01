@@ -11,6 +11,7 @@
   "type": "commonjs",
   "dependencies": {
     "@savingsatoshi/bech32js": "^1.0.1",
+    "@savingsatoshi/bitcoin_rpcjs": "^253.1.2",
     "@savingsatoshi/secp256k1js": "^1.0.1"
   }
 }
